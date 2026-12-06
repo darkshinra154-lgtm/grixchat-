@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AM-DARK-CHAT</string>
+    <string name="tagline_splash">مراسلة أصلية سريعة وآمنة</string>
+    <string name="config_banner_missing">لم يتم ضبط إعدادات Supabase بعد. اضغط لضبط رابط المشروع والمفتاح العام.</string>
+    <string name="btn_configure_supabase">إعداد اتصال Supabase</string>
+    <string name="title_supabase_setup">إعداد اتصال Supabase</string>
+    <string name="hint_supabase_url">رابط المشروع (https://xxxx.supabase.co)</string>
+    <string name="hint_supabase_anon">المفتاح العام (Anon / Publishable Key)</string>
+    <string name="hint_livekit_url">رابط خادم LiveKit (اختياري للمكالمات الجماعية)</string>
+    <string name="btn_save_config">حفظ الاتصال</string>
+    <string name="btn_test_connection">اختبار الاتصال</string>
+
+    <!-- Auth -->
+    <string name="title_sign_in">تسجيل الدخول</string>
+    <string name="subtitle_sign_in">سجّل الدخول إلى حسابك في AM-DARK-CHAT</string>
+    <string name="hint_email">البريد الإلكتروني</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="hint_confirm_password">تأكيد كلمة المرور</string>
+    <string name="hint_full_name">الاسم الكامل</string>
+    <string name="hint_username">اسم المستخدم (مثال: ahmed_99)</string>
+    <string name="hint_phone">رقم الهاتف (اختياري، بصيغة دولية)</string>
+    <string name="check_remember_session">تذكر تسجيل الدخول على هذا الجهاز</string>
+    <string name="btn_sign_in">دخول</string>
+    <string name="btn_sign_up">إنشاء حساب جديد</string>
+    <string name="link_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="link_no_account">ليس لديك حساب؟ أنشئ حساباً</string>
+    <string name="link_have_account">لديك حساب بالفعل؟ سجّل الدخول</string>
+    <string name="label_social_login">أو المتابعة عبر OAuth (PKCE)</string>
+    <string name="provider_google">Google</string>
+    <string name="provider_github">GitHub</string>
+    <string name="provider_apple">Apple</string>
+    <string name="provider_x">X (Twitter)</string>
+    <string name="provider_facebook">Facebook</string>
+    <string name="oauth_not_configured">مزود %1$s غير مفعّل بعد في إعدادات المشروع. فعّله في لوحة Supabase Authentication ثم أضف معرف المزود في إعدادات OAuth.</string>
+
+    <!-- OTP & Password Reset -->
+    <string name="title_otp">تأكيد البريد الإلكتروني</string>
+    <string name="subtitle_otp">أدخل رمز التحقق المرسل إلى %1$s</string>
+    <string name="hint_otp_code">رمز التحقق (6 أرقام)</string>
+    <string name="btn_verify_otp">تأكيد الرمز</string>
+    <string name="btn_resend_otp">إعادة إرسال الرمز</string>
+    <string name="title_forgot_password">استعادة كلمة المرور</string>
+    <string name="subtitle_forgot_password">أدخل بريدك الإلكتروني لإرسال رابط إعادة التعيين عبر Supabase Auth</string>
+    <string name="btn_send_reset">إرسال رابط الاستعادة</string>
+
+    <!-- Main Navigation Tabs -->
+    <string name="tab_chats">الدردشات</string>
+    <string name="tab_status">الحالات</string>
+    <string name="tab_communities">المجتمعات</string>
+    <string name="tab_calls">المكالمات</string>
+
+    <!-- Filters -->
+    <string name="filter_all">الكل</string>
+    <string name="filter_unread">غير المقروءة</string>
+    <string name="filter_favorites">المفضلة</string>
+    <string name="filter_groups">المجموعات</string>
+    <string name="filter_archived">المؤرشفة</string>
+
+    <!-- Chats & Messages -->
+    <string name="hint_search">ابحث عن محادثة أو @اسم_مستخدم أو رسالة...</string>
+    <string name="empty_chats">لا توجد محادثات بعد.\nابدأ محادثة جديدة بالبحث عن اسم مستخدم أو إنشاء مجموعة.</string>
+    <string name="offline_banner">وضع عدم الاتصال — ستتم مزامنة الرسائل تلقائياً عند عودة الشبكة</string>
+    <string name="hint_message_input">اكتب رسالة...</string>
+    <string name="action_send">إرسال</string>
+    <string name="action_attach">إرفاق وسائط أو موقع</string>
+    <string name="action_voice_record">تسجيل صوتي</string>
+    <string name="action_camera">التقاط صورة</string>
+    <string name="action_new_chat">محادثة جديدة</string>
+    <string name="action_new_group">مجموعة جديدة</string>
+    <string name="action_new_channel">قناة جديدة</string>
+    <string name="action_new_community">مجتمع جديد</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_profile">الملف الشخصي</string>
+    <string name="action_search">بحث</string>
+    <string name="action_retry">إعادة المحاولة</string>
+
+    <!-- Group / Poll / Event -->
+    <string name="title_create_group">إنشاء مجموعة</string>
+    <string name="hint_group_name">اسم المجموعة</string>
+    <string name="hint_group_desc">وصف المجموعة</string>
+    <string name="btn_create_group">إنشاء المجموعة</string>
+    <string name="title_create_poll">إنشاء استطلاع</string>
+    <string name="title_create_event">إنشاء حدث</string>
+
+    <!-- Status / Channels / Calls -->
+    <string name="title_create_status">نشر حالة (24 ساعة)</string>
+    <string name="btn_publish_status">نشر الحالة</string>
+    <string name="title_channels">القنوات</string>
+    <string name="btn_follow">متابعة</string>
+    <string name="btn_following">تتابعها</string>
+    <string name="call_status_ringing">جارٍ الاتصال...</string>
+    <string name="call_status_incoming">مكالمة واردة</string>
+    <string name="call_status_active">متصل</string>
+    <string name="call_status_ended">انتهت المكالمة</string>
+
+    <!-- Settings & Security -->
+    <string name="title_settings">الإعدادات والخصوصية</string>
+    <string name="title_devices">الأجهزة المرتبطة والجلسات</string>
+    <string name="title_storage">إدارة التخزين والمساحة</string>
+    <string name="title_app_lock">قفل التطبيق والمحادثات</string>
+    <string name="e2ee_honest_notice">ملاحظة الأمان: النقل محمي بـ TLS وسياسات RLS. التشفير الطرفي (E2EE) غير مفعّل في هذا الإصدار لعدم دمج مكتبة Signal Protocol مدققة متوافقة مع CodeAssist.</string>
+    <string name="btn_logout">تسجيل الخروج</string>
+    <string name="btn_logout_all">تسجيل الخروج من جميع الجلسات</string>
+
+    <!-- Validation & Errors -->
+    <string name="err_invalid_email">يرجى إدخال بريد إلكتروني صحيح.</string>
+    <string name="err_short_password">كلمة المرور يجب أن لا تقل عن 8 أحرف وتحتوي على حرف ورقم.</string>
+    <string name="err_password_mismatch">كلمتا المرور غير متطابقتين.</string>
+    <string name="err_invalid_username">اسم المستخدم يجب أن يكون 3 إلى 24 حرفاً بالإنجليزية الصغيرة أو أرقام أو _ أو .</string>
+    <string name="err_network">تعذر الاتصال بالخادم. تحقق من الإنترنت وحاول مجدداً.</string>
+</resources>

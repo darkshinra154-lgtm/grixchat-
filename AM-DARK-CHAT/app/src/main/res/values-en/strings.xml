@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AM-DARK-CHAT</string>
+    <string name="tagline_splash">Fast, native messaging powered by Supabase</string>
+    <string name="config_banner_missing">Supabase is not configured yet. Tap to enter Project URL and Anon Key.</string>
+    <string name="btn_configure_supabase">Configure Supabase</string>
+    <string name="title_supabase_setup">Supabase Connection</string>
+    <string name="hint_supabase_url">Project URL (https://xxxx.supabase.co)</string>
+    <string name="hint_supabase_anon">Anon / Publishable Key</string>
+    <string name="hint_livekit_url">LiveKit Server URL (optional for group calls)</string>
+    <string name="btn_save_config">Save Configuration</string>
+    <string name="btn_test_connection">Test Connection</string>
+
+    <string name="title_sign_in">Sign In</string>
+    <string name="subtitle_sign_in">Sign in to your AM-DARK-CHAT account</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_username">Username (e.g. ahmed_99)</string>
+    <string name="hint_phone">Phone number (optional, E.164)</string>
+    <string name="check_remember_session">Keep me signed in on this device</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="btn_sign_up">Create Account</string>
+    <string name="link_forgot_password">Forgot password?</string>
+    <string name="link_no_account">Don\'t have an account? Sign up</string>
+    <string name="link_have_account">Already have an account? Sign in</string>
+    <string name="label_social_login">Or continue via OAuth (PKCE)</string>
+
+    <string name="title_otp">Verify Email</string>
+    <string name="subtitle_otp">Enter the verification code sent to %1$s</string>
+    <string name="hint_otp_code">6-digit OTP code</string>
+    <string name="btn_verify_otp">Verify Code</string>
+    <string name="btn_resend_otp">Resend Code</string>
+    <string name="title_forgot_password">Reset Password</string>
+    <string name="subtitle_forgot_password">Enter your email to receive a Supabase Auth password reset link</string>
+    <string name="btn_send_reset">Send Reset Link</string>
+
+    <string name="tab_chats">Chats</string>
+    <string name="tab_status">Status</string>
+    <string name="tab_communities">Communities</string>
+    <string name="tab_calls">Calls</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_unread">Unread</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="filter_groups">Groups</string>
+    <string name="filter_archived">Archived</string>
+
+    <string name="hint_search">Search chats, @username, or messages...</string>
+    <string name="empty_chats">No conversations yet.\nStart a chat by searching a username or creating a group.</string>
+    <string name="offline_banner">Offline mode — messages will sync automatically when connected</string>
+    <string name="hint_message_input">Message...</string>
+    <string name="action_send">Send</string>
+    <string name="action_attach">Attach media or location</string>
+    <string name="action_voice_record">Record voice note</string>
+    <string name="action_camera">Take photo</string>
+    <string name="action_new_chat">New Chat</string>
+    <string name="action_new_group">New Group</string>
+    <string name="action_new_channel">New Channel</string>
+    <string name="action_new_community">New Community</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_profile">Profile</string>
+    <string name="action_search">Search</string>
+    <string name="action_retry">Retry</string>
+
+    <string name="title_create_group">Create Group</string>
+    <string name="hint_group_name">Group name</string>
+    <string name="hint_group_desc">Group description</string>
+    <string name="btn_create_group">Create Group</string>
+    <string name="title_create_poll">Create Poll</string>
+    <string name="title_create_event">Create Event</string>
+
+    <string name="title_create_status">New Status (24h)</string>
+    <string name="btn_publish_status">Publish Status</string>
+    <string name="title_channels">Channels</string>
+    <string name="btn_follow">Follow</string>
+    <string name="btn_following">Following</string>
+    <string name="call_status_ringing">Ringing...</string>
+    <string name="call_status_incoming">Incoming call</string>
+    <string name="call_status_active">Connected</string>
+    <string name="call_status_ended">Call ended</string>
+
+    <string name="title_settings">Settings &amp; Privacy</string>
+    <string name="title_devices">Linked Devices &amp; Sessions</string>
+    <string name="title_storage">Storage Management</string>
+    <string name="title_app_lock">App &amp; Chat Lock</string>
+    <string name="e2ee_honest_notice">Security Note: Transport uses TLS and strict RLS. End-to-End Encryption (E2EE) is not enabled in this release because no audited Signal Protocol library compatible with CodeAssist is bundled.</string>
+    <string name="btn_logout">Sign Out</string>
+    <string name="btn_logout_all">Sign Out All Sessions</string>
+
+    <string name="err_invalid_email">Please enter a valid email address.</string>
+    <string name="err_short_password">Password must be at least 8 characters with letters and numbers.</string>
+    <string name="err_password_mismatch">Passwords do not match.</string>
+    <string name="err_invalid_username">Username must be 3–24 lowercase letters, digits, _ or .</string>
+    <string name="err_network">Network error. Please check your connection and retry.</string>
+</resources>

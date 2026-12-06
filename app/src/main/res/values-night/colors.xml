@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AM-DARK-CHAT Default Dark Obsidian-Emerald Theme Tokens -->
+    <color name="bg_primary">#0B141A</color>
+    <color name="bg_surface">#111B21</color>
+    <color name="bg_elevated">#1F2C34</color>
+    <color name="bg_input">#202C33</color>
+    <color name="bg_bubble_out">#005C4B</color>
+    <color name="bg_bubble_in">#202C33</color>
+    <color name="accent_primary">#00E5A3</color>
+    <color name="accent_bright">#00A884</color>
+    <color name="accent_soft">#2200E5A3</color>
+    <color name="text_primary">#E9EDEF</color>
+    <color name="text_secondary">#8696A0</color>
+    <color name="text_on_accent">#06241B</color>
+    <color name="divider_color">#233138</color>
+    <color name="status_danger">#F15C6D</color>
+    <color name="status_warning">#FBBF24</color>
+    <color name="tick_read">#53BDEB</color>
+    <color name="tick_default">#8696A0</color>
+    <color name="ic_launcher_background">#0C1922</color>
+</resources>

@@ -1,0 +1,5 @@
+# Copy this file to config.properties (optional) or configure in-app on first launch.
+# NEVER put Supabase service_role key or private secrets here.
+SUPABASE_URL=unset
+SUPABASE_ANON_KEY=unset
+LIVEKIT_URL=unset

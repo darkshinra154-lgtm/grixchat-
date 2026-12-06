@@ -1,0 +1,6 @@
+{
+  "name": "AM-DARK-CHAT",
+  "description": "تطبيق مراسلة فوري أصلي لنظام أندرويد بلغة Java وXML مع تكامل Supabase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
